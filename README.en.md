@@ -12,7 +12,21 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.9.6](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.6) · Screen recording and local sharing
+## [Ostrov 0.9.7](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.7) · Music and Home layout
+
+**Where do you want to listen?** Press ▶ on Home when no player is active. Pick a Start menu app, browse for an EXE or open a web player. Set a default in **Settings → Music** to skip the prompt next time.
+
+![Choose a music player](images/player-097-en.png)
+
+**Make Home yours.** Resize and rearrange the blocks. The live preview shows your selection of tabs in order. Here’s an example with eleven tabs.
+
+![Live preview with eleven tabs](images/preview-097-en.png)
+
+- **Messages.** Alerts appear below the tabs so you can still switch views. Ostrov filters duplicate Discord window alerts after a message preview.
+- **Clipboard.** Choose a lifetime in minutes, hours or days. Each entry expires separately. Pinned items stay.
+- **Screen recording.** Pick GIF or MP4, choose the quality and destination folder and open recent recordings from history.
+
+### [Recording and local sharing in 0.9.6](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.6)
 
 On **Home**, click the pencil beside the player and add **Screen recording**. Choose a frame rate and decide whether to include system audio and your microphone. Record your primary screen in MP4 at up to 1080p. Press **Ctrl + Shift + F12** to finish. Find the recording in **Videos → Ostrov**.
 
