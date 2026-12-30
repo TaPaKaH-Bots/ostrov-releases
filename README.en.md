@@ -6,17 +6,29 @@ A small glass panel at the edge of your desktop. Glance at the clock, weather or
 
 **[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest)
 
-Windows 10 22H2 or Windows 11 · x64 · 4.79 MiB · English and Russian
+Windows 10 22H2 or Windows 11 · x64 · 4.86 MiB · English and Russian
 
 ![Appearance settings with a working preview of the island](images/appearance-en-090.png)
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.9.8](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.8) · Listen and watch together
+## [Ostrov 0.9.9](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.9) · Connection details, tabs and in-game messages
+
+**Messages in games.** Turn on **Settings → Messages → Show in games**. When Ostrov is hidden, only a brief card with no buttons appears. Clicks pass through to the game. Exclusive fullscreen mode may hide the card.
+
+**Messages.** A window signal identifies only the app. Ostrov now detects Telegram’s unread count and popups. With your permission, it shows the sender, channel or server when Windows includes them in the notification title.
+
+**Discord calls.** In the regular panel, **Accept** appears only when Discord gives Ostrov access to the answer button for an incoming call. Otherwise, click the card to open the original Discord window.
+
+Open **More → Together → Connection** to check whether you’re connected directly or see what to try if the connection fails. Once connected, click **Refresh** to check round-trip latency in milliseconds. Hosts can see latency for each guest. This panel hides IP addresses and invitation codes.
+
+**Tabs and chat.** The panel keeps the same width across tabs, including embedded chats. Chats stay in place at smaller scales. Move the pointer back mid-collapse to reopen smoothly from the current position. Text and buttons keep their size even with **Memory saver** on.
+
+## [Listen and watch together in 0.9.8](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.8)
 
 Open **More → Together** and invite up to seven friends. Any of the eight participants can pause, seek or resume for the whole room. Everyone controls their own volume.
 
-![Together with options to choose a file, paste a link or join with a code](images/together-098-en.png)
+![Together with options to choose a file, paste a link or join with a code](images/together-099-en.png)
 
 ### Start a session
 
