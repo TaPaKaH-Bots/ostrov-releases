@@ -6,13 +6,41 @@ A small glass panel at the edge of your desktop. Glance at the clock, weather or
 
 **[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest)
 
-Windows 10 22H2 or Windows 11 · x64 · English and Russian
+Windows 10 22H2 or Windows 11 · x64 · 4.79 MiB · English and Russian
 
 ![Appearance settings with a working preview of the island](images/appearance-en-090.png)
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.9.7](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.7) · Music and Home layout
+## [Ostrov 0.9.8](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.8) · Listen and watch together
+
+Open **More → Together** and invite up to seven friends. Any of the eight participants can pause, seek or resume for the whole room. Everyone controls their own volume.
+
+![Together with options to choose a file, paste a link or join with a code](images/together-098-en.png)
+
+### Start a session
+
+1. **Host** — choose a local file, a direct public HTTPS audio or video link, or a public YouTube video that allows embedding. Click **Create invitation** and send the code to a friend in a private chat.
+2. **Guest** — select **Join with a code**, paste the invitation, click **Generate reply code** and send the reply to the host.
+3. **Host** — paste the reply and click **Connect**. The guest approves the link if prompted and clicks **I’m ready**.
+4. Click **＋ Invite** and exchange a fresh pair of codes with each additional guest. Friends can join during playback.
+
+> **Send codes privately.** They expire after 10 minutes and contain network addresses. Your peer and Google STUN can see your IP address during setup. The room requires a direct connection between computers. If a router or provider blocks it, try another network and fresh codes.
+
+<details>
+<summary>Video quality, upload speed and link access</summary>
+
+The host streams a local file directly to each guest. Allow up to 2.5 Mbps of upload per guest for video at up to 720p, plus audio and network overhead. Only share media you have permission to share.
+
+Each participant opens links on their own computer. Ostrov keeps playback in sync. Guests need their own access to the content. Closing the room as the host ends the session for everyone.
+
+</details>
+
+### Folders on the Shelf
+
+Drag a folder onto the **Shelf** or click **＋ Folder**. Ostrov keeps a separate copy, including nested files and empty folders. To send a folder by QR, put it in a ZIP file first.
+
+### [Music and Home layout in 0.9.7](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.7)
 
 **Where do you want to listen?** Press ▶ on Home when no player is active. Pick a Start menu app, browse for an EXE or open a web player. Set a default in **Settings → Music** to skip the prompt next time.
 
