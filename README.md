@@ -1,4 +1,4 @@
-<p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="https://ostrov-windows.web.app/">Сайт и демо</a></p>
 
 <p align="center">
   <img src="images/ostrov.webp" alt="Остров для Windows. Компактная панель с Искрой и названием трека раскрывается в плеер с ярлыками и быстрыми действиями" width="100%">

@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
+<p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="https://ostrov-windows.web.app/?lang=en">Website and demo</a></p>
 
 # Ostrov for Windows
 
