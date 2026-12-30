@@ -12,11 +12,17 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [New in 0.9.4](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.4) · Drag and drop tabs
+## [Ostrov 0.9.5](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.5) · Choose how many tabs to show
 
-Reorder tabs by dragging them on the bar. Open **More** and drag **Chat** onto **Clips** to put Chat second. If all four slots are full, the last tab moves into More.
+Open **More** and use **−** and **+** to show **1 to 15 tabs**. The default is four. With six or more tabs, the bar switches to icons. You can also change the count in **Settings → Modules**.
 
-Drop a tab onto **More** to remove it from the bar. Press **Esc** to cancel a move. Ostrov saves your layout automatically. The full list is still in **Settings → Modules → Tab order**.
+Drag tabs between the bar and **More**. Press **Esc** to cancel a move. Ostrov saves your tab count and order automatically.
+
+| Quick actions beside the player | Tab count in More |
+| :---: | :---: |
+| ![Four quick actions beside the player on Home](images/music-095-en.webp) | ![A bar with nine tabs](images/look-095-en.webp) |
+
+Home fits four quick actions to the right of the player. Click the pencil to choose your own. The next time you update from 0.9.5, the bar will fill from left to right as the file downloads.
 
 Click a notification to return to the messenger window that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
 
