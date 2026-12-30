@@ -1,0 +1,66 @@
+<p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
+
+# Ostrov for Windows
+
+A small glass panel at the edge of your desktop. Glance at the clock, weather or song title. Hover to control playback, move a file to your phone or open a chat.
+
+**[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest)
+
+Windows 10 22H2 or Windows 11 · x64 · English and Russian
+
+![Appearance settings with a working preview of the island](images/appearance-en-090.png)
+
+**Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
+
+## New in 0.9.0
+
+- **Make Home yours.** Use the pencil to arrange four quick actions. Open **More** for pinned folders, apps and other tools. Press **Ctrl+K** inside the panel to find a command.
+- **Try changes as you make them.** Click the preview to expand it. Switch between seven scenes or replay an animation to see what your changes look like.
+- **Full screen.** Hide the island, reveal it at the edge or keep it visible. Click-through lets the game receive mouse input. Exclusive full-screen apps can cover the overlay.
+
+![A demo Discord banner, app selection and message privacy controls](images/messages-en-090.png)
+
+**Messages** watches for window flashes and unread counts in window titles. Choose Discord, Telegram, WhatsApp, Signal, Viber, Slack, VK or Teams. This mode needs no account token. Support depends on the desktop client.
+
+For sender, channel and message previews, enable Windows notification access separately. The permission covers all notifications. Ostrov filters for selected apps and uses details available in each notification. A client may omit the channel or hide the entire message. Alerts in games are off by default.
+
+## Try it in a minute
+
+| Goal | How |
+| --- | --- |
+| Send a file to your phone | Drag it onto the Shelf, select it and enable QR sharing for five minutes. Scan the code from the same trusted network. |
+| Follow a song | Choose an active Windows media session. Add an LRC file for synchronized lyrics. Try the three audio effects under Music. |
+| Set up a workspace | Pin folders and apps in More. Right-click a shortcut to edit it. Shift-drag one shortcut onto another to group them. |
+| Change the glass | Adjust the collapsed and expanded sizes separately. Choose a palette, shape, tint and highlights. |
+| Keep memory use low | Enable Memory saver under System. Close unused chats. Test hardware acceleration on your PC. |
+
+![Ten animated desktop pets](images/companions.webp)
+
+Pick a pet under **Settings → Pets**. Let it wander, drag it to a favorite spot or keep it still. Right-click it to chat. Choose a city under **Weather**. Turn on snow to watch it collect on window edges, then brush it away with the pointer.
+
+## Chat and voice
+
+Open ChatGPT, Gemini or DeepSeek inside the panel. Sign in with the provider and link the chat to the pet. Website changes can affect this feature. For a separate assistant, choose local Ollama or a compatible API. PC actions are limited and require confirmation.
+
+- **Voice input.** After you confirm setup, Whisper downloads separately (about 69 MB) and transcribes on your PC. Your selected chat receives the transcript. Stop listening with the stop button or collapse the panel.
+- **Speech.** Use a Windows voice or connect Google AI Studio or Google Cloud under Voice. Test the selected voice and explicitly enable spoken replies. Google receives text for synthesis and may charge for requests, including previews. You can remove the local key and revoke it with the provider.
+- **VPN.** The Assistant page offers a VPN check for ChatGPT and Gemini, enabled by default when the Windows region is Russia. DeepSeek and Ollama can connect directly. The check samples local routes. For protection during disconnects or split tunneling, configure your VPN client to block traffic outside its tunnel.
+
+<details>
+<summary>More tools and data handling</summary>
+
+- Clipboard history for text and images, pinned items, notes, reminders, timers, screenshots, color picker, sound mixer, Steam and download indicators. Clipboard recording is optional.
+- Shelf copies remain until manually deleted. Data stays in <code>%LOCALAPPDATA%\Ostrov</code> after uninstall. Clipboard history and notes are unencrypted. Keep secrets out of them. QR sharing uses unencrypted HTTP.
+- Cloud models receive requests and attachments. Weather uses Open-Meteo. Optional online lyrics search sends song titles and artists to LRCLIB. Check your recording preview before streaming, as capture protection varies by app and Windows version.
+
+</details>
+
+## Install and update
+
+Run **OstrovSetup.exe**. The installer uses your local AppData folder by default. It requires .NET Framework 4.8 and downloads WebView2 from Microsoft if missing. Microphone components are optional.
+
+Open the tray menu to check for updates or quit. Automatic checks run after startup and every 15 minutes. You can postpone a reminder for a day or disable checks. If an older version cannot reach GitHub, use the backup download above and install over your copy.
+
+The setup file has no Windows Authenticode certificate. If Windows shows an unknown publisher, verify the SHA-256 in the release notes. In-app updates verify a signed manifest, file size and SHA-256. Installation requires your approval.
+
+This repository distributes installers and release notes. Screenshots use demo data.
