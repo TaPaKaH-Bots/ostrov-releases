@@ -6,11 +6,27 @@ A small glass panel at the edge of your desktop. Glance at the clock, weather or
 
 **[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest)
 
-Windows 10 22H2 or Windows 11 · x64 · 4.86 MiB · English and Russian
+Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 ![Appearance settings with a working preview of the island](images/appearance-en-090.png)
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
+
+## [Ostrov 0.10.0](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.0) · Personal packs
+
+Ostrov’s creator issues keys through the bot and can customize each pack with a pet, a theme and settings for built-in features. For example, the creator can adjust animation timing and the pet’s size during desktop walks. You can preview the changes first. Once activated, the pack works offline.
+
+1. Open the [Ostrov keys bot on Telegram](https://t.me/Code_ostrovBot), tap **Start** and request a key. The owner can approve your request from a phone in a private chat with the bot. Once approved, the bot creates and sends you a single-use `OST2-…` key even if the owner’s PC is off.
+2. In Ostrov, open **Settings → Pets → Personal key**. Paste your key and click **Load from GitHub**. Previewing a pack doesn’t use up the key.
+3. Open the bot from Ostrov. If all six characters on your PC match those in Telegram, confirm your request in the bot and click **Apply** on your PC. If five minutes have passed, load the pack again.
+
+**Desktop walks.** Some pets can move real shortcuts on your desktop. You can turn this off before activation. To move shortcuts back, go to **Settings → Pets → Restore positions**.
+
+**On another PC.** Your pack is linked to your Telegram account and works on multiple PCs. For packs issued by the bot, select **Мои наборы → На другой ПК** (My packs → Another PC) in the bot to get your `OSR2-…` recovery code whenever you need it. On the other PC, paste it into **Personal key**, click **Load from GitHub**, confirm the request with the same Telegram account and click **Restore**.
+
+**What gets restored?** New keys issued by the bot restore the entire pack, including its appearance and feature settings. Older recovery codes issued manually for a pet restore only that pet.
+
+> Activation and transfers require Telegram, GitHub and Firebase. Only enter keys and recovery codes in the Ostrov app. If you didn’t start a request, don’t confirm it.
 
 ## [Ostrov 0.9.9](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.9) · Connection details, tabs and in-game messages
 
