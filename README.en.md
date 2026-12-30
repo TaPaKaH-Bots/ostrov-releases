@@ -12,6 +12,13 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.2](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.2) · Player selection and pointer response
+
+- **Player selection.** Click the source above the track to choose a player. Select **Auto** to follow Windows again, or open another player from the same menu.
+- **Music in a browser.** Ostrov recognizes SoundCloud, Yandex Music and other services from playback details. If the service is unclear, you’ll see the browser name. A tab appears once the browser exposes its player to Windows.
+- **Pointer response.** Repeated events at the edge no longer restart your delay. Ostrov detects the pointer entering and leaving sooner.
+- **Activation.** Enter your key or restore a pack on another PC in **Settings → Activation**. Your collection stays in **Pets**. The exclusive pet gets a smoother walk and click reaction with this update. No need to enter your key again.
+
 ## [Ostrov 0.10.1](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.1) · Pet collection
 
 **One key can unlock several pets.** Ostrov’s creator can bundle up to 32 exclusive pets from the catalog into a single pack. One exclusive pet is available so far. The [Telegram bot](https://t.me/Code_ostrovBot) hides pet names from recipients. You can preview your pack in Ostrov before you activate it.
@@ -25,7 +32,7 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 Ostrov’s creator issues keys through the bot and can customize each pack with a pet, a theme and settings for built-in features. For example, the creator can adjust animation timing and the pet’s size during desktop walks. You can preview the changes first. Once activated, the pack works offline.
 
 1. Open the [Ostrov keys bot on Telegram](https://t.me/Code_ostrovBot), tap **Start** and request a key. The owner can approve your request from a phone in a private chat with the bot. Once approved, the bot creates and sends you a single-use `OST2-…` key even if the owner’s PC is off.
-2. In Ostrov, open **Settings → Pets → Personal key**. Paste your key and click **Load from GitHub**. Previewing a pack doesn’t use up the key.
+2. In Ostrov, open **Settings → Activation → Personal key**. Paste your key and click **Load from GitHub**. Previewing a pack doesn’t use up the key.
 3. Open the bot from Ostrov. If all six characters on your PC match those in Telegram, confirm your request in the bot and click **Apply** on your PC. If five minutes have passed, load the pack again.
 
 **Desktop walks.** Some pets can move real shortcuts on your desktop. You can turn this off before activation. To move shortcuts back, go to **Settings → Pets → Restore positions**.
