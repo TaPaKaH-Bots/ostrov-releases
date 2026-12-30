@@ -12,11 +12,11 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [New in 0.9.3](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.3)
+## [New in 0.9.4](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.4) · Drag and drop tabs
 
-Ostrov combines the Discord window alert and message text into one card. Separate messages appear in order. If you collapse the panel with Esc, the card keeps its text and its action.
+Reorder tabs by dragging them on the bar. Open **More** and drag **Chat** onto **Clips** to put Chat second. If all four slots are full, the last tab moves into More.
 
-**Customize the tabs** · Open **More → Configure** and scroll to **Tab order**. The first four visible tabs appear in the top row. To replace Text with Chat, use ↑ to move Chat above Text. Use the visibility button to hide a tab or bring it back.
+Drop a tab onto **More** to remove it from the bar. Press **Esc** to cancel a move. Ostrov saves your layout automatically. The full list is still in **Settings → Modules → Tab order**.
 
 Click a notification to return to the messenger window that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
 
