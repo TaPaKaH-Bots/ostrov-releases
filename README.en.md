@@ -12,9 +12,9 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [New in 0.9.2](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.2)
+## [New in 0.9.3](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.3)
 
-Drag shortcuts by their icons. The row stays in place when the track changes. Alerts from different windows appear in sequence. Ostrov checks both update channels for the newest release.
+Ostrov combines the Discord window alert and message text into one card. Separate messages appear in order. If you collapse the panel with Esc, the card keeps its text and its action.
 
 **Customize the tabs** · Open **More → Configure** and scroll to **Tab order**. The first four visible tabs appear in the top row. To replace Text with Chat, use ↑ to move Chat above Text. Use the visibility button to hide a tab or bring it back.
 
