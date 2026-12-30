@@ -12,9 +12,11 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## New in 0.9.0
+## New in 0.9.1
 
-- **Make Home yours.** Use the pencil to arrange four quick actions. Open **More** for pinned folders, apps and other tools. Press **Ctrl+K** inside the panel to find a command.
+Pinned shortcuts stay on Home. Click a notification to return to the messenger that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
+
+- **Make Home yours.** Use the pencil to arrange four quick actions. Use **＋** on Home to pin an app or folder. You can also show the shortcuts in More. Press **Ctrl+K** inside the panel to find a command.
 - **Try changes as you make them.** Click the preview to expand it. Switch between seven scenes or replay an animation to see what your changes look like.
 - **Full screen.** Hide the island, reveal it at the edge or keep it visible. Click-through lets the game receive mouse input. Exclusive full-screen apps can cover the overlay.
 
@@ -30,7 +32,7 @@ For sender, channel and message previews, enable Windows notification access sep
 | --- | --- |
 | Send a file to your phone | Drag it onto the Shelf, select it and enable QR sharing for five minutes. Scan the code from the same trusted network. |
 | Follow a song | Choose an active Windows media session. Add an LRC file for synchronized lyrics. Try the three audio effects under Music. |
-| Set up a workspace | Pin folders and apps in More. Right-click a shortcut to edit it. Shift-drag one shortcut onto another to group them. |
+| Set up a workspace | Pin folders and apps on Home. Right-click a shortcut to edit it. Shift-drag one shortcut onto another to group them. |
 | Change the glass | Adjust the collapsed and expanded sizes separately. Choose a palette, shape, tint and highlights. |
 | Keep memory use low | Enable Memory saver under System. Close unused chats. Test hardware acceleration on your PC. |
 
