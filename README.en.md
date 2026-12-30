@@ -12,6 +12,14 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.1](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.1) · Pet collection
+
+**One key can unlock several pets.** Ostrov’s creator can bundle up to 32 exclusive pets from the catalog into a single pack. One exclusive pet is available so far. The [Telegram bot](https://t.me/Code_ostrovBot) hides pet names from recipients. You can preview your pack in Ostrov before you activate it.
+
+- Go to **Settings → Pets → My collection** and click **Select** next to a pet. You can have one active pet per PC.
+- To remove just one pet, click the × next to its name and confirm **Remove from this PC**. The other pets stay in your collection.
+- Restoring a pack through **Мои наборы → На другой ПК** (My packs → Another PC) brings back the entire pack, including pets you removed locally.
+
 ## [Ostrov 0.10.0](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.0) · Personal packs
 
 Ostrov’s creator issues keys through the bot and can customize each pack with a pet, a theme and settings for built-in features. For example, the creator can adjust animation timing and the pet’s size during desktop walks. You can preview the changes first. Once activated, the pack works offline.
