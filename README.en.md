@@ -12,9 +12,13 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## New in 0.9.1
+## [New in 0.9.2](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.2)
 
-Pinned shortcuts stay on Home. Click a notification to return to the messenger that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
+Drag shortcuts by their icons. The row stays in place when the track changes. Alerts from different windows appear in sequence. Ostrov checks both update channels for the newest release.
+
+**Customize the tabs** · Open **More → Configure** and scroll to **Tab order**. The first four visible tabs appear in the top row. To replace Text with Chat, use ↑ to move Chat above Text. Use the visibility button to hide a tab or bring it back.
+
+Click a notification to return to the messenger window that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
 
 - **Make Home yours.** Use the pencil to arrange four quick actions. Use **＋** on Home to pin an app or folder. You can also show the shortcuts in More. Press **Ctrl+K** inside the panel to find a command.
 - **Try changes as you make them.** Click the preview to expand it. Switch between seven scenes or replay an animation to see what your changes look like.
