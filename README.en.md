@@ -12,7 +12,18 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.9.5](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.5) · Choose how many tabs to show
+## [Ostrov 0.9.6](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.9.6) · Screen recording and local sharing
+
+On **Home**, click the pencil beside the player and add **Screen recording**. Choose a frame rate and decide whether to include system audio and your microphone. Record your primary screen in MP4 at up to 1080p. Press **Ctrl + Shift + F12** to finish. Find the recording in **Videos → Ostrov**.
+
+![Ostrov screen recording controls](images/record-096-en.webp)
+
+- **Open a screenshot on your phone.** Click Share and scan the QR code. The link lasts five minutes and keeps the file on your PC. Anyone with the link and network access to your PC can open it. Use a trusted network as the transfer uses HTTP.
+- **Dictation.** Open Text, dictate a sentence and review it before inserting it. Whisper transcribes speech on your PC.
+- **30 pets.** Browse the [gallery](images/pets-096-en.webp), see them move on the [website](https://ostrov-windows.web.app/) and pick a companion in Settings.
+- **Search.** Create QR codes in Search. Windows commands via `>` are off by default and require confirmation for each run.
+
+## Choose how many tabs to show
 
 Open **More** and use **−** and **+** to show **1 to 15 tabs**. The default is four. With six or more tabs, the bar switches to icons. You can also change the count in **Settings → Modules**.
 
@@ -22,7 +33,7 @@ Drag tabs between the bar and **More**. Press **Esc** to cancel a move. Ostrov s
 | :---: | :---: |
 | ![Four quick actions beside the player on Home](images/music-095-en.webp) | ![A bar with nine tabs](images/look-095-en.webp) |
 
-Home fits four quick actions to the right of the player. Click the pencil to choose your own. The next time you update from 0.9.5, the bar will fill from left to right as the file downloads.
+Home fits four quick actions to the right of the player. Click the pencil to choose your own. Update progress follows the download and reaches 100% after the installer passes verification.
 
 Click a notification to return to the messenger window that sent it. If the chat has its own window, you return to that conversation. In a shared window, the messenger decides which conversation to display.
 
@@ -46,7 +57,7 @@ For sender, channel and message previews, enable Windows notification access sep
 | Change the glass | Adjust the collapsed and expanded sizes separately. Choose a palette, shape, tint and highlights. |
 | Keep memory use low | Enable Memory saver under System. Close unused chats. Test hardware acceleration on your PC. |
 
-![Ten animated desktop pets](images/companions.webp)
+![All 30 Ostrov desktop companions](images/pets-096-en.webp)
 
 Pick a pet under **Settings → Pets**. Let it wander, drag it to a favorite spot or keep it still. Right-click it to chat. Choose a city under **Weather**. Turn on snow to watch it collect on window edges, then brush it away with the pointer.
 
