@@ -12,6 +12,15 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.4 · Players and reconnection](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.4)
+
+- **Together.** Open Yandex Music, Deezer or Spotify, play a track and select it from Windows media sessions to search YouTube. Pick an accessible recording for everyone to play independently. Subscriptions are not shared.
+- **SoundCloud.** Sign in using your regular browser. The Ostrov extension picks up public tracks and their playback position. You can also paste a public link.
+- **Pinggy.** Update both apps to reconnect automatically after brief outages and switch addresses in active rooms. A new invitation may be needed if the connection drops before handoff. Local files still use a direct connection.
+- **Controls.** Larger power buttons with icons and confirmation.
+
+![Other players and Windows tracks](images/together-0104-en.png)
+
 ## [Ostrov 0.10.3](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.3) · Watch and listen together
 
 - **Start with the current track.** Select Together on the cover. Ostrov picks up the link and position from the built-in SoundCloud, YouTube or YouTube Music player. For Chrome and Yandex Browser tabs, install the extension once via Extension. If only the title and artist are available, pick a YouTube search result.
@@ -78,7 +87,7 @@ Open **More → Together** and invite up to seven friends. Any of the eight part
 
 ### If a direct connection fails
 
-Choose **Via Pinggy** for public media. The guest enters the invitation, checks the address, opens the player and clicks **I’m ready**. Both sides confirm the connection. Pinggy sees network addresses. The link, position and commands are encrypted. Everyone loads the media locally. The tunnel closes when the host leaves. Start a new room after about an hour.
+Choose **Via Pinggy** for public media. The guest enters the invitation, checks the address, opens the player and clicks **I’m ready**. Both sides confirm the connection. Pinggy sees network addresses. The link, position and commands are encrypted. Everyone loads the media locally. The tunnel closes when the host leaves. Starting with 0.10.4, the host sends the next address ahead of time. A longer interruption may require another invite.
 
 <details>
 <summary>Video quality, upload speed and link access</summary>
