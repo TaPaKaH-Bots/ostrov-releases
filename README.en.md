@@ -12,6 +12,12 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.3](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.3) · Watch and listen together
+
+- **Start with the current track.** Select Together on the cover. Ostrov picks up the link and position from the built-in SoundCloud, YouTube or YouTube Music player. For Chrome and Yandex Browser tabs, install the extension once via Extension. If only the title and artist are available, pick a YouTube search result.
+- **If a direct connection fails**, select Via Pinggy for public links. Send one private invitation per friend. No reply code is needed. The host needs Windows OpenSSH Client. Local files still require a direct connection.
+- **Notifications and animations.** Improved detection of Telegram Desktop pop-ups, smoothed out exclusive pet animations and fixed the Track fingerprint tooltip.
+
 ## [Ostrov 0.10.2](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.2) · Player selection and pointer response
 
 - **Player selection.** Click the source above the track to choose a player. Select **Auto** to follow Windows again, or open another player from the same menu.
@@ -59,16 +65,20 @@ Open **More → Together → Connection** to check whether you’re connected di
 
 Open **More → Together** and invite up to seven friends. Any of the eight participants can pause, seek or resume for the whole room. Everyone controls their own volume.
 
-![Together with options to choose a file, paste a link or join with a code](images/together-099-en.png)
+![A SoundCloud track in Together with the Via Pinggy button](images/together-0103-en.png)
 
-### Start a session
+### Direct connection
 
-1. **Host** — choose a local file, a direct public HTTPS audio or video link, or a public YouTube video that allows embedding. Click **Create invitation** and send the code to a friend in a private chat.
+1. **Host** — choose a local file, a direct public HTTPS audio or video link, or a public SoundCloud track or YouTube video that allows embedding. Click **Create invitation** and send the code to a friend in a private chat.
 2. **Guest** — select **Join with a code**, paste the invitation, click **Generate reply code** and send the reply to the host.
 3. **Host** — paste the reply and click **Connect**. The guest approves the link if prompted and clicks **I’m ready**.
 4. Click **＋ Invite** and exchange a fresh pair of codes with each additional guest. Friends can join during playback.
 
-> **Send codes privately.** They expire after 10 minutes and contain network addresses. Your peer and Google STUN can see your IP address during setup. The room requires a direct connection between computers. If a router or provider blocks it, try another network and fresh codes.
+> **Send codes privately.** They expire in 10 minutes and contain network addresses. Your friend and Google STUN may see your IP.
+
+### If a direct connection fails
+
+Choose **Via Pinggy** for public media. The guest enters the invitation, checks the address, opens the player and clicks **I’m ready**. Both sides confirm the connection. Pinggy sees network addresses. The link, position and commands are encrypted. Everyone loads the media locally. The tunnel closes when the host leaves. Start a new room after about an hour.
 
 <details>
 <summary>Video quality, upload speed and link access</summary>
