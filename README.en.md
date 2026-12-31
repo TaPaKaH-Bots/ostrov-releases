@@ -12,6 +12,22 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.7 · Snow on windows and personal pack requests](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.7)
+
+**Desktop snow**
+
+- Snow still settles along the top edge of regular windows.
+- When you maximize a window, snow keeps falling. It no longer builds up along the top edge or slides off when you open Ostrov.
+- In full screen, snow stays hidden even when you open Ostrov.
+
+**How to request a personal pack**
+
+1. Open [@Code_ostrovBot on Telegram](https://t.me/Code_ostrovBot) and send `/request`.
+2. Describe your pet, attach up to 5 photos and tell the creator which design changes and features you’d like. You can skip any step.
+3. Review your request and confirm that you want to send it. Only then can the creator see your answers and photos.
+
+The creator puts packs together by hand and can’t guarantee every request. When the creator issues your pack, the bot sends the code and instructions in a private chat. Enter the code in **Settings → Activation**.
+
 ## [Ostrov 0.10.6 · Choose from 19 music services](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.6)
 
 - **See what's playing where.** Click the source above the track title to switch between players detected by Windows or open another service.
@@ -187,7 +203,7 @@ For sender, channel and message previews, enable Windows notification access sep
 
 ![All 30 Ostrov desktop companions](images/pets-096-en.webp)
 
-Pick a pet under **Settings → Pets**. Let it wander, drag it to a favorite spot or keep it still. Right-click it to chat. Choose a city under **Weather**. Turn on snow to watch it collect on window edges, then brush it away with the pointer.
+Pick a pet under **Settings → Pets**. Let it wander, drag it to a favorite spot or keep it still. Right-click it to chat. Choose a city under **Weather**. Turn on snow to watch it collect on the edges of regular windows, then brush it away with the pointer.
 
 ## Chat and voice
 
