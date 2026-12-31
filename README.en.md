@@ -12,6 +12,23 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.8 · Lite mode](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.8)
+
+Turn on **Settings → Low-spec PCs → Lite mode**. Ostrov simplifies effects, draws fewer snowflakes and goes idle after 4 seconds when no tasks are active. Restart Ostrov to turn off WebView2 hardware acceleration. All features and your previous settings remain available.
+
+On a fresh install, Ostrov recommends Lite mode if it detects 8 GiB of RAM or less, up to two logical processors, or only integrated graphics or software rendering. You can clear the checkbox. Updates keep your current mode.
+
+### System requirements
+
+Both modes require **Windows 10 22H2 or Windows 11 (x64)**, **.NET Framework 4.8** and **Microsoft Edge WebView2**. If WebView2 is missing, the installer downloads it from Microsoft over the internet. A dedicated graphics card is optional.
+
+| Mode | RAM | Logical processors | Graphics |
+| --- | --- | --- | --- |
+| Standard | 8 GB or more | 4 or more | Integrated graphics are sufficient |
+| Lite | 4 GB or more | 2 or more | Integrated graphics are sufficient |
+
+These are guidelines for comfortable use. We haven’t tested the exact hardware minimum.
+
 ## [Ostrov 0.10.7 · Snow on windows and personal pack requests](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.7)
 
 **Desktop snow**
@@ -199,7 +216,7 @@ For sender, channel and message previews, enable Windows notification access sep
 | Follow a song | Choose an active Windows media session. Add an LRC file for synchronized lyrics. Try the three audio effects under Music. |
 | Set up a workspace | Pin folders and apps on Home. Right-click a shortcut to edit it. Shift-drag one shortcut onto another to group them. |
 | Change the glass | Adjust the collapsed and expanded sizes separately. Choose a palette, shape, tint and highlights. |
-| Keep memory use low | Enable Memory saver under System. Close unused chats. Test hardware acceleration on your PC. |
+| Keep memory use low | Try Lite mode in Settings → Low-spec PCs. Close unused chats. |
 
 ![All 30 Ostrov desktop companions](images/pets-096-en.webp)
 
@@ -224,7 +241,7 @@ Open ChatGPT, Gemini or DeepSeek inside the panel. Sign in with the provider and
 
 ## Install and update
 
-Run **OstrovSetup.exe**. The installer uses your local AppData folder by default. It requires .NET Framework 4.8 and downloads WebView2 from Microsoft if missing. Microphone components are optional.
+Run **OstrovSetup.exe** (**5.18 MiB**). The installer uses your local AppData folder by default. Microphone components are optional.
 
 Open the tray menu to check for updates or quit. Automatic checks run after startup and every 15 minutes. You can postpone a reminder for a day or disable checks. If an older version cannot reach GitHub, use the backup download above and install over your copy.
 
