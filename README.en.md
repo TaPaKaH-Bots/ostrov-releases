@@ -12,6 +12,21 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.6 · Choose from 19 music services](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.6)
+
+- **See what's playing where.** Click the source above the track title to switch between players detected by Windows or open another service.
+- **Your players on Home.** Go to **Settings → Music** to choose which of the 19 services appear in the menu. For example, keep just SoundCloud, Yandex Music and Spotify. Hidden services still appear when Windows detects playback.
+- **Default player.** Choose a desktop app or a website that opens in Ostrov or your browser. When no player is active, pressing ▶ opens your selection.
+- **Launch installed players.** Auto looks for the player among your Windows apps. If there is no match, the service opens inside Ostrov.
+- **Music effects.** Bass moves the outline, while mids and highs add ripples and highlights. Preview the music pill and Home player in settings.
+- **Color picker.** When WebView2 cannot pick a color, a native magnifier opens. Click to copy the color or press Esc to cancel.
+- **Sign-in and library.** Click **Sign in** next to a service. SoundCloud also has a dedicated **Library** button.
+- **Together.** Open any of the 19 services in Ostrov or your browser. Use a direct link to a public SoundCloud track or YouTube video that allows embedding. For other services, search YouTube by title and pick an available recording.
+
+> Each service opens in its own Ostrov profile. The site determines whether sign-in and playback are available. If the site restricts sign-in, click the globe to open it in your browser.
+
+![Ostrov music settings with the default player, sign-in, SoundCloud library and switches for Home shortcuts](images/music-0106-en.png)
+
 ## [Ostrov 0.10.5 · Your SoundCloud library in Together](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.5)
 
 - **SoundCloud in Ostrov.** Open **More → Together → SoundCloud**, sign in inside the player and open your library. The player uses its own profile, so you’ll need to sign in even if you’re already signed in to Edge.
