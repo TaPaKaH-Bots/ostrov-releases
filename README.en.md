@@ -12,14 +12,23 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.10.5 · Your SoundCloud library in Together](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.5)
+
+- **SoundCloud in Ostrov.** Open **More → Together → SoundCloud**, sign in inside the player and open your library. The player uses its own profile, so you’ll need to sign in even if you’re already signed in to Edge.
+- **Share a track.** Play a public track that allows embedding. Return to **Together**, choose the recording and select **Create invitation**. Your friend plays it on their own device. The invitation doesn’t give them access to your account or library.
+- **Choose the recording.** If Windows only shows a title, open **Other players** to pick a SoundCloud tab detected by the extension or paste a public link. YouTube search has its own button.
+- **Fixes.** Unnamed timers no longer show “Time’s up” on start. Seeking is available when the player supports it and reports the track duration. This update fixes garbled Cyrillic text in window titles and intermittent chat connection failures with a proxy.
+
+> Some sign-in providers restrict access in embedded windows. If you can’t sign in, open SoundCloud in your browser and share a public track using the Ostrov extension or a link.
+
+![SoundCloud sign-in and library in Together](images/together-0105-en.png)
+
 ## [Ostrov 0.10.4 · Players and reconnection](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.4)
 
 - **Together.** Open Yandex Music, Deezer or Spotify, play a track and select it from Windows media sessions to search YouTube. Pick an accessible recording for everyone to play independently. Subscriptions are not shared.
-- **SoundCloud.** Sign in using your regular browser. The Ostrov extension picks up public tracks and their playback position. You can also paste a public link.
+- **SoundCloud.** In 0.10.4, sign-in opened in your regular browser. The Ostrov extension picked up public tracks and their playback position.
 - **Pinggy.** Update both apps to reconnect automatically after brief outages and switch addresses in active rooms. A new invitation may be needed if the connection drops before handoff. Local files still use a direct connection.
 - **Controls.** Larger power buttons with icons and confirmation.
-
-![Other players and Windows tracks](images/together-0104-en.png)
 
 ## [Ostrov 0.10.3](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.3) · Watch and listen together
 
