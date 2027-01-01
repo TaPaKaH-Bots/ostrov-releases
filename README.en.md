@@ -12,9 +12,9 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.10.8 · Lite mode](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.8)
+## [Ostrov 0.10.9 · Lower memory use at idle](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.9)
 
-Turn on **Settings → Low-spec PCs → Lite mode**. Ostrov simplifies effects, draws fewer snowflakes and goes idle after 4 seconds when no tasks are active. Restart Ostrov to turn off WebView2 hardware acceleration. All features and your previous settings remain available.
+Open **Settings → Low-spec PCs** to see the idle delay, pet animation rate and graphics acceleration status. Lite mode starts unloading the panel after 2 seconds of inactivity when no tasks are running. The 24-hour clock keeps ticking even with seconds enabled. Turning Lite mode off restores your usual settings. Restart only if prompted to apply a change to graphics acceleration.
 
 On a fresh install, Ostrov recommends Lite mode if it detects 8 GiB of RAM or less, up to two logical processors, or only integrated graphics or software rendering. You can clear the checkbox. Updates keep your current mode.
 
