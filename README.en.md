@@ -12,6 +12,13 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.2 · Personal modules and app scene templates](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.2)
+
+- **A custom button in chat.** If you received a module code, enter it in **Settings → Activation** and confirm your Telegram account. In an API or Ollama chat, the new button prepares a draft from selected text or the entire input. You can review it before you send. Open **My modules** to disable the button or check for module updates.
+- **App profiles.** Go to **Settings → Modules → App scenes** and choose **Work**, **Gaming** or **Music**. Pick an open app and customize the temporary changes. For instance, hide the pet and snow while gaming and bring them back when you switch to the desktop.
+- **VPN for chats and APIs.** In **Settings → Assistant**, choose which services require a VPN route check. Tab visibility is independent. If the route disappears, Ostrov closes the affected web chat. The check may miss proxies and split tunnels. Enable your VPN’s kill switch for protection during disconnects.
+- **Pets.** We optimized animations while pets walk around the desktop.
+
 ## [Ostrov 0.11.1 · Mouse gestures, Liquid Glass 2.0 and 27 chat sites](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.1)
 
 - **Gestures on the collapsed island.** Drag left for the next track, right for the previous one or down to expand Ostrov. Open **Settings → Quick actions** to reassign these gestures, double-click, middle click and both scroll directions. To move Ostrov, hold it for a quarter of a second or drag with **Shift**.
@@ -251,7 +258,7 @@ Choose from 27 chat sites inside the panel. In ChatGPT, Gemini and DeepSeek you 
 
 - **Voice input.** After you confirm setup, Whisper downloads separately (about 69 MB) and transcribes on your PC. Your selected chat receives the transcript. Stop listening with the stop button or collapse the panel.
 - **Speech.** Use a Windows voice or connect Google AI Studio or Google Cloud under Voice. Test the selected voice and explicitly enable spoken replies. Google receives text for synthesis and may charge for requests, including previews. You can remove the local key and revoke it with the provider.
-- **VPN.** The Assistant page offers a VPN check for ChatGPT and Gemini, enabled by default when the Windows region is Russia. DeepSeek and Ollama can connect directly. The check samples local routes. For protection during disconnects or split tunneling, configure your VPN client to block traffic outside its tunnel.
+- **VPN.** The Assistant page offers a VPN check for selected services. By default, it checks ChatGPT, Gemini and Claude when the Windows region is Russia. DeepSeek and Ollama can connect directly. The check samples local routes. For protection during disconnects or split tunneling, configure your VPN client to block traffic outside its tunnel.
 
 <details>
 <summary>More tools and data handling</summary>
