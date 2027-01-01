@@ -12,6 +12,12 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.5 · Pets and presets](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.5)
+
+Choose a personality and accessories in Settings → Pets. Bring along a second pet or drag your companion to the top of a window to sit there. Ghost is available separately with a personal Studio code.
+
+Try a study, streaming or movie preset. Choose which notifications to keep and how far to lower music volume. Expand the AI browser without reloading the page. Lite mode saves memory on desktop walks.
+
 ## [Ostrov 0.11.4 · Together and smart shelf](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.4)
 
 Hosts can switch videos and reorder the queue. Guests can suggest tracks. Share a page from the room browser in chat after checking the URL for personal data. Each person opens it separately. Shared seeking works only in supported players.
