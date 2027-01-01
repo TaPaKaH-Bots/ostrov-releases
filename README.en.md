@@ -12,11 +12,27 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.1 · Mouse gestures, Liquid Glass 2.0 and 27 chat sites](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.1)
+
+- **Gestures on the collapsed island.** Drag left for the next track, right for the previous one or down to expand Ostrov. Open **Settings → Quick actions** to reassign these gestures, double-click, middle click and both scroll directions. To move Ostrov, hold it for a quarter of a second or drag with **Shift**.
+- **Liquid Glass 2.0.** A soft highlight follows your pointer, the glass flexes when pressed and controls fade in as the panel opens. Under **Settings → Appearance**, adjust the spring strength, set transparency for each tab and blend in the Windows accent color. To match your wallpaper, set the accent color to Automatic in Windows Personalization. Lite mode turns off the interactive effects.
+- **24 new chat sites.** Choose which of the 27 sites to show under **Settings → Assistant → Chat tabs**. Options include Perplexity, Claude, Alice and GigaChat. Sign-in depends on the service. The pet does not automatically read replies aloud on the new sites.
+- **Settings search.** Try searching for “swipe left” and select a result. Ostrov opens the right section and highlights the matching row. **Quit Ostrov** is now next to **Done**, which closes just the Settings window.
+- **Memory and CPU use.** With Memory saver or Lite mode on, the idle main panel can unload even while Settings stays open. To take a reading at idle, choose **Settings → Low-spec PCs → Close and measure**. Wait for the time shown without opening Ostrov, then return to the same section to see the result.
+- **Installation.** If the installer recommends Lite mode, hover over it or press **Tab** to focus the option and see what changes. Setup checks whether Windows already has WebView2. If it’s missing, confirm the download from Microsoft.
+
+<details>
+<summary>All 24 new chat sites</summary>
+
+Perplexity, Claude, Grok, Qwen, Alice, GigaChat, Copilot, Le Chat, Kimi, Z.ai, Poe, You.com, Meta AI, HuggingChat, Duck.ai, Character.AI, Venice, Arena, DeepAI, ChatPDF, Consensus, Baidu, Doubao, Blackbox AI.
+
+</details>
+
 ## [Ostrov 0.11.0 · App scenes and a lightweight equalizer](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.0)
 
 **Settings → Modules → App scenes.** Hide the pet and message previews in a game or switch to a dark theme while reading. Set up to 20 rules for specific apps or full-screen mode. The first matching rule takes priority. Your usual preferences return when no rule applies.
 
-**Music when collapsed.** Choose the Title layout in Music settings. Ostrov can now draw the cover art, six equalizer bars and a bass-reactive glow directly in Rust. Enable memory saving or Lite mode, keep the lightweight equalizer on and close Settings. The web panel can unload when it has no active tasks, and your music keeps playing.
+**Music when collapsed.** Choose the Title layout in Music settings. Ostrov can now draw the cover art, six equalizer bars and a bass-reactive glow directly in Rust. Enable memory saving or Lite mode, keep the lightweight equalizer on and collapse the panel. The web panel can unload when it has no active tasks, and your music keeps playing.
 
 **Settings → Low-spec PCs**
 
@@ -27,7 +43,7 @@ Lite mode starts unloading the panel after 2 seconds of inactivity when no tasks
 
 ### System requirements
 
-Both modes require **Windows 10 22H2 or Windows 11 (x64)**, **.NET Framework 4.8** and **Microsoft Edge WebView2**. If WebView2 is missing, the installer downloads it from Microsoft over the internet. A dedicated graphics card is optional.
+Both modes require **Windows 10 22H2 or Windows 11 (x64)**, **.NET Framework 4.8** and **Microsoft Edge WebView2**. If WebView2 is missing, setup offers to download it from Microsoft over the internet. A dedicated graphics card is optional.
 
 | Mode | RAM | Logical processors | Graphics |
 | --- | --- | --- | --- |
@@ -231,7 +247,7 @@ Pick a pet under **Settings → Pets**. Let it wander, drag it to a favorite spo
 
 ## Chat and voice
 
-Open ChatGPT, Gemini or DeepSeek inside the panel. Sign in with the provider and link the chat to the pet. Website changes can affect this feature. For a separate assistant, choose local Ollama or a compatible API. PC actions are limited and require confirmation.
+Choose from 27 chat sites inside the panel. In ChatGPT, Gemini and DeepSeek you can sign in with the provider and link the chat to the pet. Website changes can affect this feature. For a separate assistant, choose local Ollama or a compatible API. PC actions are limited and require confirmation.
 
 - **Voice input.** After you confirm setup, Whisper downloads separately (about 69 MB) and transcribes on your PC. Your selected chat receives the transcript. Stop listening with the stop button or collapse the panel.
 - **Speech.** Use a Windows voice or connect Google AI Studio or Google Cloud under Voice. Test the selected voice and explicitly enable spoken replies. Google receives text for synthesis and may charge for requests, including previews. You can remove the local key and revoke it with the provider.
@@ -248,7 +264,7 @@ Open ChatGPT, Gemini or DeepSeek inside the panel. Sign in with the provider and
 
 ## Install and update
 
-Run **OstrovSetup.exe** (**5.18 MiB**). The installer uses your local AppData folder by default. Microphone components are optional.
+Save any drafts and quit an older version from the tray menu before running **OstrovSetup.exe**. The installer uses your local AppData folder by default. Microphone components are optional.
 
 Open the tray menu to check for updates or quit. Automatic checks run after startup and every 15 minutes. You can postpone a reminder for a day or disable checks. If an older version cannot reach GitHub, use the backup download above and install over your copy.
 
