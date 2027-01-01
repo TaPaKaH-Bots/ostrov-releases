@@ -12,6 +12,12 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.4 · Together and smart shelf](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.4)
+
+Hosts can switch videos and reorder the queue. Guests can suggest tracks. Share a page from the room browser in chat after checking the URL for personal data. Each person opens it separately. Shared seeking works only in supported players.
+
+On the shelf, open More to create shelves, find duplicates or undo moves. Select copies and click Selected for labels, ZIP and image tools. Copies on the 24 hours shelf expire automatically while Ostrov is running or at the next launch. Originals stay in place.
+
 ## [Ostrov 0.11.3 · Music, Together and privacy](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.3)
 
 - **Settings → Privacy.** Block new internet requests from Ostrov services or choose individual permissions for weather, lyrics, automatic update checks, cloud AI and speech. The optional log keeps the last 50 decisions in memory until exit, without messages or URLs.
@@ -170,20 +176,14 @@ Open **More → Together → Connection** to check whether you’re connected di
 
 Open **More → Together** and invite up to seven friends. Any of the eight participants can pause, seek or resume for the whole room. Everyone controls their own volume.
 
-![A SoundCloud track in Together with the Via Pinggy button](images/together-0103-en.png)
 
-### Direct connection
+Click Create with an empty field or paste a video, public YouTube playlist, public SoundCloud track or direct HTTPS media link. Auto tries Pinggy using Windows OpenSSH, then the experimental Cloudflare Quick Tunnel. Ostrov downloads its client from GitHub (56 MB) if needed and verifies SHA-256. LAN remains available if both fail. You can also select a mode manually.
 
-1. **Host** — choose a local file, a direct public HTTPS audio or video link, or a public SoundCloud track or YouTube video that allows embedding. Click **Create invitation** and send the code to a friend in a private chat.
-2. **Guest** — select **Join with a code**, paste the invitation, click **Generate reply code** and send the reply to the host.
-3. **Host** — paste the reply and click **Connect**. The guest approves the link if prompted and clicks **I’m ready**.
-4. Click **＋ Invite** and exchange a fresh pair of codes with each additional guest. Friends can join during playback.
+Send a fresh invitation privately to each guest. It expires after 10 minutes. For a tunnel, compare six digits over voice or private chat before admitting a friend. Reject unexpected requests. The service sees IP addresses, timing and traffic volume. Links, chat and controls are encrypted. Each player loads the media separately. Ostrov renews Pinggy in advance. A longer outage may require a new invitation. Leaving as host closes the tunnel.
 
-> **Send codes privately.** They expire in 10 minutes and contain network addresses. Your friend and Google STUN may see your IP.
+Hosts can switch videos and reorder the queue. Guests can suggest tracks. Share a page from the room browser in chat after checking the URL for personal data. Each person opens it separately. Shared seeking works only in supported players.
 
-### If a direct connection fails
-
-Choose **Via Pinggy** for public media. The guest enters the invitation, checks the address, opens the player and clicks **I’m ready**. Both sides confirm the connection. Pinggy sees network addresses. The link, position and commands are encrypted. Everyone loads the media locally. The tunnel closes when the host leaves. Starting with 0.10.4, the host sends the next address ahead of time. A longer interruption may require another invite.
+Local files require LAN. Exchange invitation and reply codes privately. They contain local addresses. Video uses up to 2.5 Mbps per guest at up to 720p plus audio and network overhead.
 
 <details>
 <summary>Video quality, upload speed and link access</summary>
