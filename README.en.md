@@ -12,11 +12,18 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
-## [Ostrov 0.10.9 · Lower memory use at idle](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.10.9)
+## [Ostrov 0.11.0 · App scenes and a lightweight equalizer](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.0)
 
-Open **Settings → Low-spec PCs** to see the idle delay, pet animation rate and graphics acceleration status. Lite mode starts unloading the panel after 2 seconds of inactivity when no tasks are running. The 24-hour clock keeps ticking even with seconds enabled. Turning Lite mode off restores your usual settings. Restart only if prompted to apply a change to graphics acceleration.
+**Settings → Modules → App scenes.** Hide the pet and message previews in a game or switch to a dark theme while reading. Set up to 20 rules for specific apps or full-screen mode. The first matching rule takes priority. Your usual preferences return when no rule applies.
 
-On a fresh install, Ostrov recommends Lite mode if it detects 8 GiB of RAM or less, up to two logical processors, or only integrated graphics or software rendering. You can clear the checkbox. Updates keep your current mode.
+**Music when collapsed.** Choose the Title layout in Music settings. Ostrov can now draw the cover art, six equalizer bars and a bass-reactive glow directly in Rust. Enable memory saving or Lite mode, keep the lightweight equalizer on and close Settings. The web panel can unload when it has no active tasks, and your music keeps playing.
+
+**Settings → Low-spec PCs**
+
+- Click **Measure** to check CPU and memory use, including the Settings window and Ostrov’s WebView2 processes. Measurements run locally only when requested.
+- Choose when to reduce the frame rate of effects. Full-screen apps and battery power have separate switches, both off by default.
+
+Lite mode starts unloading the panel after 2 seconds of inactivity when no tasks are running. On a fresh install, Ostrov recommends Lite mode if it detects 8 GiB of RAM or less, up to two logical processors, or only integrated graphics or software rendering. You can clear the checkbox. Updates keep your current mode.
 
 ### System requirements
 
