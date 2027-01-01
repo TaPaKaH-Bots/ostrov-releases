@@ -12,6 +12,15 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.3 · Music, Together and privacy](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.3)
+
+- **Settings → Privacy.** Block new internet requests from Ostrov services or choose individual permissions for weather, lyrics, automatic update checks, cloud AI and speech. The optional log keeps the last 50 decisions in memory until exit, without messages or URLs.
+- **Keep AI and speech on this PC.** Use local Ollama, an installed Whisper model and Windows voices. Ostrov asks before sending an attachment to a cloud API.
+- **My music.** Save favorites and playback bookmarks. History and listening statistics are optional and stay on this PC. Set volume profiles, pause on headphone disconnect or lower volume during calls.
+- **Together.** Suggest SoundCloud and YouTube tracks and vote for what plays next. Room members can see the links. The host chooses the track and guests confirm loading it.
+
+The internet block closes web chats, the player and the room. Transfers in progress may finish. Other apps, Windows services and LAN sharing operate separately. Open a web chat first to manage site permissions.
+
 ## [Ostrov 0.11.2 · Personal modules and app scene templates](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.2)
 
 - **A custom button in chat.** If you received a module code, enter it in **Settings → Activation** and confirm your Telegram account. In an API or Ollama chat, the new button prepares a draft from selected text or the entire input. You can review it before you send. Open **My modules** to disable the button or check for module updates.
