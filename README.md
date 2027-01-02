@@ -5,18 +5,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/releases/download/v0.11.8-v1Fix/OstrovSetup.exe"><img src="images/download.png" alt="Скачать Остров для Windows" width="300"></a><br>
+  <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe"><img src="images/download.png" alt="Скачать Остров для Windows" width="300"></a><br>
   <b>Windows 10 22H2 / 11 · x64</b> &nbsp; · &nbsp; Русский и English<br>
-  <a href="https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates-0.11.8-v1Fix/OstrovSetup.exe">Резервная загрузка</a> &nbsp; · &nbsp; <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8-v1Fix">Что нового и как проверить файл</a> &nbsp; · &nbsp; <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/issues/new">Сообщить об ошибке</a>
+  <a href="https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe">Резервная загрузка</a> &nbsp; · &nbsp; <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.9">Что нового и как проверить файл</a> &nbsp; · &nbsp; <a href="https://github.com/TaPaKaH-Bots/ostrov-releases/issues/new">Сообщить об ошибке</a>
 </p>
 
 **Остров** живёт у края рабочего стола. В свёрнутом виде он показывает часы, погоду или текущий трек. Подведи курсор к панели, чтобы переключить музыку, достать файл с полки или открыть чат. Уведи мышь, и панель свернётся.
 
-## [Остров 0.11.8 v1Fix](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8-v1Fix)
+## [Остров 0.11.9](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.9)
 
 При ошибке удаления или восстановления заметки список остаётся прежним и сразу появляется кнопка «Повторить». После автосохранения список обновляется без потери выделения. Копию последней удалённой заметки можно убрать из органайзера. В инструкции теперь 24 темы с поиском и тренажёр жестов. Открой её в настройках в разделе «Система».
 
-Если у тебя уже есть 0.11.8, сохрани черновики, выйди из Острова через трей и запусти установщик вручную. Номер версии остался прежним, поэтому автообновление пропустит этот выпуск. При первом запуске Остров попросит принять вторую редакцию соглашения.
+Исправления 0.11.8 v1Fix теперь доступны через автообновление. В настройках обновлений включи «Устанавливать автоматически», чтобы Остров скачал пакет в фоне и установил при следующем запуске. Если ты ещё не принял вторую редакцию соглашения, Остров предложит её при запуске.
 
 ## [Остров 0.11.8 · Прогулка питомца и очередь «Вместе»](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8)
 
@@ -359,9 +359,9 @@ Perplexity, Claude, Grok, Qwen, Алиса, ГигаЧат, Copilot, Le Chat, Ki
 
 ## Установка и обновления
 
-Если проверка обновлений не проходит, скачай [последний установщик по резервной ссылке](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates-0.11.8-v1Fix/OstrovSetup.exe) и запусти его поверх своей версии. Сначала сохрани открытый чат и черновики.
+Если проверка обновлений не проходит, скачай [последний установщик по резервной ссылке](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) и запусти его поверх своей версии. Сначала сохрани открытый чат и черновики.
 
-1. Скачай [OstrovSetup.exe](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/download/v0.11.8-v1Fix/OstrovSetup.exe). Если запущена старая версия, сохрани черновики и закрой Остров через меню в трее.
+1. Скачай [OstrovSetup.exe](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe). Если запущена старая версия, сохрани черновики и закрой Остров через меню в трее.
 2. Запусти установщик. По умолчанию он ставит Остров в `%LOCALAPPDATA%\Programs\Ostrov` для текущего пользователя. Ярлык и запуск при входе в Windows можно выбрать отдельно.
 3. Наведи мышь на панель и открой шестерёнку. Для прогноза укажи город в разделе **Погода**.
 
@@ -369,7 +369,7 @@ Perplexity, Claude, Grok, Qwen, Алиса, ГигаЧат, Copilot, Le Chat, Ki
 | :--- | :--- |
 | **Первый запуск** · Компоненты для микрофона загружаются отдельно после подтверждения. | **Следующие версии** · Остров проверяет GitHub после запуска и каждые 15 минут. Новую версию также показывает значок в трее. Можно обновиться, отложить напоминание на сутки или отключить автоматическую проверку. |
 
-> **О проверке файла.** Установщик пока без сертификата Windows Authenticode. При первом запуске Windows может показать неизвестного издателя. Сверь SHA-256 с описанием [релиза](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8-v1Fix). При обновлении из приложения Остров сам проверяет подпись описания выпуска, размер и SHA-256 файла. Установщик скачивается по кнопке или при включённой автоустановке.
+> **О проверке файла.** Установщик пока без сертификата Windows Authenticode. При первом запуске Windows может показать неизвестного издателя. Сверь SHA-256 с описанием [релиза](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.9). При обновлении из приложения Остров сам проверяет подпись описания выпуска, размер и SHA-256 файла. Установщик скачивается по кнопке или при включённой автоустановке.
 
 <details>
 <summary><b>Где хранятся данные и что уходит в сеть</b></summary>
