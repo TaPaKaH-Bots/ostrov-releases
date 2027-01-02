@@ -12,6 +12,16 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.8 · Desktop pets and the Together queue](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8)
+
+- **Pets.** Throwing a pet now moves the window independently of sprite redraws. Fixed a jump on release.
+- **Together.** Open the queue and vote during local file playback. The room keeps its chat when you switch to a playlist.
+- **Notifications.** See whether the inbox is empty or access is blocked. Retry after a loading error.
+- **Interface.** Fixed clipped buttons, lost keyboard focus and effect speed settings reverting after rapid changes.
+- **Privacy.** Network reads check permission throughout the operation. Changing the cloud service or model requires fresh consent before Ghost sends an image.
+
+Opening a specific conversation depends on Windows and your messenger. Telegram, extended sessions on two PCs and throwing on low-end laptops still need testing. Updates use Ostrov’s signing key. The installer does not have an Authenticode signature, so Windows may show a warning.
+
 ## [Ostrov 0.11.7 · Games and notifications](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.7)
 
 - **After a game**, see what you missed. In Settings → Messages, opt in to history until exit, prioritize contacts or snooze a reminder.
