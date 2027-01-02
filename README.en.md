@@ -12,6 +12,14 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.6 · Startup and updates](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.6)
+
+- **Start with Windows.** In Settings → System, choose whether to launch Ostrov when you sign in to Windows.
+- **Automatic installation.** Installation is manual by default. Enable it to download and verify updates in the background. The update installs the next time you start Ostrov, so your current session continues uninterrupted.
+- **Cancel a pending update.** Turn off automatic installation before the next launch. Leave automatic checks enabled to get reminders and install updates manually.
+
+Install 0.11.6 manually. Automatic installation applies to future versions.
+
 ## [Ostrov 0.11.5 · Pets and presets](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.5)
 
 Choose a personality and accessories in Settings → Pets. Bring along a second pet or drag your companion to the top of a window to sit there. Ghost is available separately with a personal Studio code.
@@ -290,6 +298,6 @@ Save any drafts and quit an older version from the tray menu before running **Os
 
 Open the tray menu to check for updates or quit. Automatic checks run after startup and every 15 minutes. You can postpone a reminder for a day or disable checks. If an older version cannot reach GitHub, use the backup download above and install over your copy.
 
-The setup file has no Windows Authenticode certificate. If Windows shows an unknown publisher, verify the SHA-256 in the release notes. In-app updates verify a signed manifest, file size and SHA-256. Installation requires your approval.
+The setup file has no Windows Authenticode certificate. If Windows shows an unknown publisher, verify the SHA-256 in the release notes. In-app updates verify a signed manifest, file size and SHA-256. Install manually or enable automatic installation in Settings → System.
 
 This repository distributes installers and release notes. Screenshots use demo data.
