@@ -12,13 +12,19 @@ Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
 
+## [Ostrov 0.11.7 · Games and notifications](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.7)
+
+- **After a game**, see what you missed. In Settings → Messages, opt in to history until exit, prioritize contacts or snooze a reminder.
+- **Opening Discord and Telegram conversations** is a separate option requiring Windows notification text access. A banner click or Open in the notification center tries the original Windows notification. Old or duplicate messages may only bring the app forward. Telegram and two-PC tests remain open.
+- **In Together**, vote on the next video. The first tied item wins unless the host picks another. Queue and replacement links have separate drafts.
+- **Personalization** includes a guide, seasonal effects and individual particle speeds and amounts.
+- **Installation** stays manual by default. With auto-install enabled, optionally allow restarts after ten idle minutes when Ostrov is free. The installer does not yet carry a Windows publisher signature.
+
 ## [Ostrov 0.11.6 · Startup and updates](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.6)
 
 - **Start with Windows.** In Settings → System, choose whether to launch Ostrov when you sign in to Windows.
 - **Automatic installation.** Installation is manual by default. Enable it to download and verify updates in the background. The update installs the next time you start Ostrov, so your current session continues uninterrupted.
 - **Cancel a pending update.** Turn off automatic installation before the next launch. Leave automatic checks enabled to get reminders and install updates manually.
-
-Install 0.11.6 manually. Automatic installation applies to future versions.
 
 ## [Ostrov 0.11.5 · Pets and presets](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.5)
 
