@@ -4,13 +4,19 @@
 
 A small glass panel at the edge of your desktop. Glance at the clock, weather or song title. Hover to control playback, move a file to your phone or open a chat.
 
-**[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest/download/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/latest)
+**[Download Ostrov for Windows x64](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/download/v0.11.8-v1Fix/OstrovSetup.exe)** · [Backup download](https://raw.githubusercontent.com/TaPaKaH-Bots/ostrov-releases/updates-0.11.8-v1Fix/OstrovSetup.exe) · [Release notes and SHA-256](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8-v1Fix)
 
 Windows 10 22H2 or Windows 11 · x64 · English and Russian
 
 ![Appearance settings with a working preview of the island](images/appearance-en-090.png)
 
 **Already using Ostrov in Russian?** Right-click the tray icon, choose **Настройки**, then **Внешний вид → Language → English**. Save open drafts and click **Restart**. A fresh installation on English Windows starts in English.
+
+## [Ostrov 0.11.8 v1Fix](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8-v1Fix)
+
+If deleting or restoring a note fails, the list stays intact and Retry appears immediately. Autosave refreshes the list and keeps your selection. You can remove the last deleted note’s recovery copy from the organizer. The guide now includes 24 searchable topics and gesture practice. Open it in Settings → System.
+
+Already using 0.11.8? Save your drafts, quit Ostrov from the system tray and run the installer manually. Automatic updates skip builds with the same version number. On first launch, Ostrov will ask you to accept the revised agreement.
 
 ## [Ostrov 0.11.8 · Desktop pets and the Together queue](https://github.com/TaPaKaH-Bots/ostrov-releases/releases/tag/v0.11.8)
 
